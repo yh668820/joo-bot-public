@@ -1,0 +1,23 @@
+{
+  "name": "joo-bot",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node test.js && node test-dbauth.js && node test-sessions.js && node test-games.js && node test-access.js && node test-menu.js && node test-group.js && node test-features.js && node test-ai.js && node test-mod.js && node test-mention.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@napi-rs/canvas": "^1.2.1",
+    "@whiskeysockets/baileys": "7.0.0-rc14",
+    "pg": "8.13.1",
+    "pino": "10.4.0",
+    "sharp": "^0.33.5"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
